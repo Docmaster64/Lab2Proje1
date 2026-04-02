@@ -1,0 +1,14 @@
+[2026-04-02 17:20:01] Kartlar dağıtıldı. Oyun başlıyor.
+[2026-04-02 17:20:12] Penaltı karşılaşmasını Oyuncu kazandı!
+[2026-04-02 17:20:18] Penaltı karşılaşmasını Oyuncu kazandı!
+[2026-04-02 17:20:24] İkilik karşılaşmasını Oyuncu kazandı!
+[2026-04-02 17:20:29] Kaleci Karşı Karşıya karşılaşmasını Oyuncu kazandı!
+[2026-04-02 17:20:31] Üçlük karşılaşmasını Oyuncu kazandı!
+[2026-04-02 17:20:33] Servis karşılaşmasını Bilgisayar kazandı!
+[2026-04-02 17:20:36] Servis karşılaşmasını Oyuncu kazandı!
+[2026-04-02 17:20:39] İkilik karşılaşmasını Oyuncu kazandı!
+[2026-04-02 17:20:41] Servis karşılaşmasını Oyuncu kazandı!
+[2026-04-02 17:20:45] Serbest Atış karşılaşmasını Oyuncu kazandı!
+[2026-04-02 17:20:50] Servis karşılaşmasını Oyuncu kazandı!
+[2026-04-02 17:20:53] Serbest Vuruş karşılaşmasını Oyuncu kazandı!
+[2026-04-02 17:20:54] Oyun Bitti. Kazanan: Oyuncu
